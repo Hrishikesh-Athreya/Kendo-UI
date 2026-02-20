@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "kendo-react-mcp-server": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@progress/kendo-react-mcp@latest"]
+    }
+  }
+}
